@@ -9,7 +9,9 @@ Add-Type -AssemblyName System.Drawing
 $source = (Resolve-Path -LiteralPath $SourceDirectory).Path
 $destination = Join-Path $PSScriptRoot '..\public\work-index'
 $images = Join-Path $destination 'images'
+$assetDirectory = Join-Path $destination 'files'
 New-Item -ItemType Directory -Force -Path $images | Out-Null
+New-Item -ItemType Directory -Force -Path $assetDirectory | Out-Null
 
 $categories = [ordered]@{
     BANNER_POPUP = '배너 · 팝업'
@@ -29,7 +31,9 @@ foreach ($category in $categories.Keys) {
     $categoryPath = Join-Path $source $category
     foreach ($folder in (Get-ChildItem -LiteralPath $categoryPath -Directory | Sort-Object Name)) {
         $number++
-        $files = @(Get-ChildItem -LiteralPath $folder.FullName -File -Recurse)
+        $files = @(Get-ChildItem -LiteralPath $folder.FullName -File -Recurse | Where-Object {
+            $_.Extension -ne '.log' -and $_.FullName -notmatch '[\\/]\.vscode[\\/]'
+        } | Sort-Object FullName)
         $visuals = @($files | Where-Object { $_.Extension -match '^\.(jpg|jpeg|png|gif)$' })
         $preferred = @($visuals | Where-Object { $_.BaseName -like "$($folder.Name)*" -and $_.Name -notmatch 'source|시안|적용|ex\.' })
         if ($preferred.Count -eq 0) { $preferred = $visuals }
@@ -71,7 +75,29 @@ foreach ($category in $categories.Keys) {
             $date = ('{0:D4}.{1}.{2}' -f (2000 + $year), $parts[0].Substring(2, 2), $parts[0].Substring(4, 2))
         }
         $title = if ($parts.Count -ge 3) { $parts[2] -replace '_', ' ' } else { $folder.Name }
+        $id = '{0:D3}' -f $number
+        $itemDirectory = Join-Path $assetDirectory $id
+        New-Item -ItemType Directory -Force -Path $itemDirectory | Out-Null
+        $assets = [System.Collections.Generic.List[object]]::new()
+        $fileNumber = 0
+        foreach ($file in $files) {
+            $fileNumber++
+            $fileName = ('{0:D3}{1}' -f $fileNumber, $file.Extension.ToLowerInvariant())
+            $isImage = $file.Extension -match '^\.(jpg|jpeg|png|gif)$'
+            if ($isImage) {
+                Copy-Item -LiteralPath $file.FullName -Destination (Join-Path $itemDirectory $fileName)
+            }
+            $relativeName = $file.FullName.Substring($folder.FullName.Length + 1).Replace('\', '/')
+            $assets.Add([ordered]@{
+                name = $relativeName
+                url = if ($isImage) { "./work-index/files/$id/$fileName" } else { $null }
+                type = $file.Extension.TrimStart('.').ToUpperInvariant()
+                size = $file.Length
+                image = $isImage
+            })
+        }
         $items.Add([ordered]@{
+            id = $id
             category = $category
             categoryLabel = $categories[$category]
             title = $title
@@ -81,9 +107,10 @@ foreach ($category in $categories.Keys) {
             images = $visuals.Count
             sources = @($files | Where-Object { $_.Extension -match '^\.(psd|ai)$' }).Count
             files = $files.Count
+            assets = $assets
         })
     }
 }
 
 $items | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $destination 'items.json') -Encoding utf8
-Write-Output "생성 완료: $($items.Count)개 작업, $(@(Get-ChildItem -LiteralPath $images -File).Count)개 미리보기"
+Write-Output "생성 완료: $($items.Count)개 작업, $(@(Get-ChildItem -LiteralPath $images -File).Count)개 미리보기, $(@(Get-ChildItem -LiteralPath $assetDirectory -File -Recurse).Count)개 자료"

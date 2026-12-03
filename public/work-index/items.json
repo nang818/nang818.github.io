@@ -1,5 +1,6 @@
 [
   {
+    "id": "001",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "코로나19",
@@ -8,9 +9,19 @@
     "preview": "001.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "200324_POPUP_코로나19.jpg",
+        "url": "./work-index/files/001/001.jpg",
+        "type": "JPG",
+        "size": 331784,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "002",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "AWS클라우드이벤트",
@@ -19,9 +30,19 @@
     "preview": "002.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "200608_POPUP_AWS클라우드이벤트.jpg",
+        "url": "./work-index/files/002/001.jpg",
+        "type": "JPG",
+        "size": 205711,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "003",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "AI바우처지원사업",
@@ -30,9 +51,26 @@
     "preview": "003.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "200806_POPUP_AI바우처지원사업.png",
+        "url": "./work-index/files/003/001.png",
+        "type": "PNG",
+        "size": 80801,
+        "image": true
+      },
+      {
+        "name": "AI바우처지원사업관련클라우드안내_02.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 841305,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "004",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "도메인추석연휴공지사항",
@@ -41,9 +79,26 @@
     "preview": "004.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "200928_BNR_도메인추석연휴공지사항.jpg",
+        "url": "./work-index/files/004/001.jpg",
+        "type": "JPG",
+        "size": 395378,
+        "image": true
+      },
+      {
+        "name": "도메인_추석연휴 공지사항.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 5779402,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "005",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "NCP사명변경안내",
@@ -52,9 +107,26 @@
     "preview": "005.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "201022_POPUP_NCP사명변경안내.jpg",
+        "url": "./work-index/files/005/001.jpg",
+        "type": "JPG",
+        "size": 60649,
+        "image": true
+      },
+      {
+        "name": "ncp사명변경안내팝업.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 221881,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "006",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "KORIDC광군절",
@@ -63,9 +135,47 @@
     "preview": "006.jpg",
     "images": 3,
     "sources": 2,
-    "files": 5
+    "files": 5,
+    "assets": [
+      {
+        "name": "[KORIDC]광군절배너1920x800.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 8435222,
+        "image": false
+      },
+      {
+        "name": "[KORIDC]광군절배너mobile.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 2788041,
+        "image": false
+      },
+      {
+        "name": "201023_HEROBNR_KORIDC광군절_MO.jpg",
+        "url": "./work-index/files/006/003.jpg",
+        "type": "JPG",
+        "size": 162657,
+        "image": true
+      },
+      {
+        "name": "201023_HEROBNR_KORIDC광군절_PC.jpg",
+        "url": "./work-index/files/006/004.jpg",
+        "type": "JPG",
+        "size": 556801,
+        "image": true
+      },
+      {
+        "name": "ex.png",
+        "url": "./work-index/files/006/005.png",
+        "type": "PNG",
+        "size": 1064076,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "007",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "즉시개통서버",
@@ -74,9 +184,33 @@
     "preview": "007.jpg",
     "images": 2,
     "sources": 1,
-    "files": 3
+    "files": 3,
+    "assets": [
+      {
+        "name": "201103_BNR_즉시개통서버.jpg",
+        "url": "./work-index/files/007/001.jpg",
+        "type": "JPG",
+        "size": 223916,
+        "image": true
+      },
+      {
+        "name": "즉시개통서버210713ver.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 6003995,
+        "image": false
+      },
+      {
+        "name": "quick_nuripopup.jpg",
+        "url": "./work-index/files/007/003.jpg",
+        "type": "JPG",
+        "size": 246161,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "008",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "AWS구글광고",
@@ -85,9 +219,40 @@
     "preview": "008.jpg",
     "images": 2,
     "sources": 2,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "201112_BNR_AWS구글광고_300x300.jpg",
+        "url": "./work-index/files/008/001.jpg",
+        "type": "JPG",
+        "size": 84515,
+        "image": true
+      },
+      {
+        "name": "201112_BNR_AWS구글광고_600x314.jpg",
+        "url": "./work-index/files/008/002.jpg",
+        "type": "JPG",
+        "size": 154466,
+        "image": true
+      },
+      {
+        "name": "AWS구글광고300x300.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 719641,
+        "image": false
+      },
+      {
+        "name": "AWS구글광고600x314.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1800184,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "009",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "즉시개통서버",
@@ -96,9 +261,26 @@
     "preview": "009.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "201202_BNR_즉시개통서버.jpg",
+        "url": "./work-index/files/009/001.jpg",
+        "type": "JPG",
+        "size": 64316,
+        "image": true
+      },
+      {
+        "name": "즉시개통서버배너02.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 449477,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "010",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "KORIDC1212",
@@ -107,9 +289,40 @@
     "preview": "010.jpg",
     "images": 2,
     "sources": 2,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "201212_HEROBNR_KORIDC1212_MO.jpg",
+        "url": "./work-index/files/010/001.jpg",
+        "type": "JPG",
+        "size": 113036,
+        "image": true
+      },
+      {
+        "name": "201212_HEROBNR_KORIDC1212_PC.jpg",
+        "url": "./work-index/files/010/002.jpg",
+        "type": "JPG",
+        "size": 310473,
+        "image": true
+      },
+      {
+        "name": "중국_1212배너_mobile.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 766835,
+        "image": false
+      },
+      {
+        "name": "중국_1212배너.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1617823,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "011",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "도메인21년새해공지사항",
@@ -118,9 +331,26 @@
     "preview": "011.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "201231_BNR_도메인21년새해공지사항.png",
+        "url": "./work-index/files/011/001.png",
+        "type": "PNG",
+        "size": 116170,
+        "image": true
+      },
+      {
+        "name": "도메인_새해공지사항.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 3146433,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "012",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "KORIDC",
@@ -129,9 +359,40 @@
     "preview": "012.jpg",
     "images": 2,
     "sources": 2,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "210105_HEROBNR_KORIDC_MO.jpg",
+        "url": "./work-index/files/012/001.jpg",
+        "type": "JPG",
+        "size": 148946,
+        "image": true
+      },
+      {
+        "name": "210105_HEROBNR_KORIDC_PC.jpg",
+        "url": "./work-index/files/012/002.jpg",
+        "type": "JPG",
+        "size": 381768,
+        "image": true
+      },
+      {
+        "name": "m-main-bnr03.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1154299,
+        "image": false
+      },
+      {
+        "name": "main-bnr-img03.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 4804775,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "013",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "도메인설날공지사항",
@@ -140,9 +401,26 @@
     "preview": "013.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "210209_BNR_도메인설날공지사항.jpg",
+        "url": "./work-index/files/013/001.jpg",
+        "type": "JPG",
+        "size": 283286,
+        "image": true
+      },
+      {
+        "name": "도메인설날공지사항.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 4676619,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "014",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "기본제공서비스바로가기배너",
@@ -151,9 +429,26 @@
     "preview": "014.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "210602_BNR_기본제공서비스바로가기배너.jpg",
+        "url": "./work-index/files/014/001.jpg",
+        "type": "JPG",
+        "size": 32603,
+        "image": true
+      },
+      {
+        "name": "최종시안.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 127899,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "015",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "추석",
@@ -162,9 +457,26 @@
     "preview": "015.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "210917_POPUP_추석.jpg",
+        "url": "./work-index/files/015/001.jpg",
+        "type": "JPG",
+        "size": 246474,
+        "image": true
+      },
+      {
+        "name": "도메인클럽추석팝업.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1234177,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "016",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "랜섬웨어서버백신할인",
@@ -173,9 +485,26 @@
     "preview": "016.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "211124_POPUP_랜섬웨어서버백신할인.jpg",
+        "url": "./work-index/files/016/001.jpg",
+        "type": "JPG",
+        "size": 315358,
+        "image": true
+      },
+      {
+        "name": "사이트리뉴얼EVENT.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1032570,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "017",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "이벤트배너",
@@ -184,9 +513,33 @@
     "preview": "017.jpg",
     "images": 2,
     "sources": 1,
-    "files": 3
+    "files": 3,
+    "assets": [
+      {
+        "name": "211209_HEROBNR_이벤트배너.jpg",
+        "url": "./work-index/files/017/001.jpg",
+        "type": "JPG",
+        "size": 470805,
+        "image": true
+      },
+      {
+        "name": "KORIDC_이벤트배너.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 8423309,
+        "image": false
+      },
+      {
+        "name": "koridc-bnr.png",
+        "url": "./work-index/files/017/003.png",
+        "type": "PNG",
+        "size": 1275932,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "018",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "KORIDC상품배너",
@@ -195,9 +548,26 @@
     "preview": "018.jpg",
     "images": 2,
     "sources": 0,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "220404_HEROBNR_KORIDC상품배너.jpg",
+        "url": "./work-index/files/018/001.jpg",
+        "type": "JPG",
+        "size": 408102,
+        "image": true
+      },
+      {
+        "name": "시안02.png",
+        "url": "./work-index/files/018/002.png",
+        "type": "PNG",
+        "size": 1841157,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "019",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "KORIDC",
@@ -206,9 +576,19 @@
     "preview": "019.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "220530_HEROBNR_KORIDC.png",
+        "url": "./work-index/files/019/001.png",
+        "type": "PNG",
+        "size": 447001,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "020",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "KORIDCssdvps",
@@ -217,9 +597,19 @@
     "preview": "020.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "220613_POPUP_KORIDCssdvps.jpg",
+        "url": "./work-index/files/020/001.jpg",
+        "type": "JPG",
+        "size": 111340,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "021",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "네이버웍스신청날개배너",
@@ -228,9 +618,33 @@
     "preview": "021.jpg",
     "images": 2,
     "sources": 1,
-    "files": 3
+    "files": 3,
+    "assets": [
+      {
+        "name": "220720_BNR_네이버웍스신청날개배너.png",
+        "url": "./work-index/files/021/001.png",
+        "type": "PNG",
+        "size": 9868,
+        "image": true
+      },
+      {
+        "name": "적용모습.png",
+        "url": "./work-index/files/021/002.png",
+        "type": "PNG",
+        "size": 997671,
+        "image": true
+      },
+      {
+        "name": "naverworks_free.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 124772,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "022",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "도메인할인이벤트",
@@ -239,9 +653,40 @@
     "preview": "022.jpg",
     "images": 2,
     "sources": 2,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "220929_BNR_도메인할인이벤트_223x119.jpg",
+        "url": "./work-index/files/022/001.jpg",
+        "type": "JPG",
+        "size": 24242,
+        "image": true
+      },
+      {
+        "name": "220929_BNR_도메인할인이벤트_557x50.jpg",
+        "url": "./work-index/files/022/002.jpg",
+        "type": "JPG",
+        "size": 24219,
+        "image": true
+      },
+      {
+        "name": "event_220929.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 481923,
+        "image": false
+      },
+      {
+        "name": "event_bnr_220929.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 182170,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "023",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "코로케이션할인이벤트",
@@ -250,9 +695,47 @@
     "preview": "023.jpg",
     "images": 5,
     "sources": 0,
-    "files": 5
+    "files": 5,
+    "assets": [
+      {
+        "name": "230530_POPUP_코로케이션할인이벤트_300x300.png",
+        "url": "./work-index/files/023/001.png",
+        "type": "PNG",
+        "size": 25847,
+        "image": true
+      },
+      {
+        "name": "230530_POPUP_코로케이션할인이벤트_400x400.jpg",
+        "url": "./work-index/files/023/002.jpg",
+        "type": "JPG",
+        "size": 131425,
+        "image": true
+      },
+      {
+        "name": "230530_POPUP_코로케이션할인이벤트_400x471.png",
+        "url": "./work-index/files/023/003.png",
+        "type": "PNG",
+        "size": 39103,
+        "image": true
+      },
+      {
+        "name": "230530_POPUP_코로케이션할인이벤트_600x314.png",
+        "url": "./work-index/files/023/004.png",
+        "type": "PNG",
+        "size": 38466,
+        "image": true
+      },
+      {
+        "name": "230530_POPUP_코로케이션할인이벤트_900x1600.png",
+        "url": "./work-index/files/023/005.png",
+        "type": "PNG",
+        "size": 135785,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "024",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "K비대면바우처",
@@ -261,9 +744,26 @@
     "preview": "024.jpg",
     "images": 2,
     "sources": 0,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "230623_BNR_K비대면바우처_2881x2881.png",
+        "url": "./work-index/files/024/001.png",
+        "type": "PNG",
+        "size": 292855,
+        "image": true
+      },
+      {
+        "name": "230623_BNR_K비대면바우처_3840x1350.png",
+        "url": "./work-index/files/024/002.png",
+        "type": "PNG",
+        "size": 446964,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "025",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "도메인포워딩중단안내",
@@ -272,9 +772,26 @@
     "preview": "025.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "230816_POPUP_도메인포워딩중단안내.jpg",
+        "url": "./work-index/files/025/001.jpg",
+        "type": "JPG",
+        "size": 106683,
+        "image": true
+      },
+      {
+        "name": "도메인포워딩서비스일시중단안내팝업.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1410555,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "026",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "SSL안내배너",
@@ -283,9 +800,19 @@
     "preview": "026.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "230825_BNR_SSL안내배너.jpg",
+        "url": "./work-index/files/026/001.jpg",
+        "type": "JPG",
+        "size": 117733,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "027",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "ddos랜딩페이지",
@@ -294,9 +821,19 @@
     "preview": "027.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "ddos-popup.png",
+        "url": "./work-index/files/027/001.png",
+        "type": "PNG",
+        "size": 21354,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "028",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "인프라구축컨설팅클라우드",
@@ -305,9 +842,33 @@
     "preview": "028.jpg",
     "images": 3,
     "sources": 0,
-    "files": 3
+    "files": 3,
+    "assets": [
+      {
+        "name": "231129_BNR_메일광고하프배너01.png",
+        "url": "./work-index/files/028/001.png",
+        "type": "PNG",
+        "size": 34984,
+        "image": true
+      },
+      {
+        "name": "231129_BNR_메일광고하프배너02.png",
+        "url": "./work-index/files/028/002.png",
+        "type": "PNG",
+        "size": 27318,
+        "image": true
+      },
+      {
+        "name": "231129_BNR_인프라구축컨설팅클라우드.png",
+        "url": "./work-index/files/028/003.png",
+        "type": "PNG",
+        "size": 88244,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "029",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "도메인고객센터운영안내",
@@ -316,9 +877,19 @@
     "preview": "029.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "231214_POPUP_도메인고객센터운영안내.jpg",
+        "url": "./work-index/files/029/001.jpg",
+        "type": "JPG",
+        "size": 203220,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "030",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "클라우드광고배너",
@@ -327,9 +898,33 @@
     "preview": "030.jpg",
     "images": 3,
     "sources": 0,
-    "files": 3
+    "files": 3,
+    "assets": [
+      {
+        "name": "231228_BNR_클라우드광고배너_1200x1200.png",
+        "url": "./work-index/files/030/001.png",
+        "type": "PNG",
+        "size": 1676682,
+        "image": true
+      },
+      {
+        "name": "231228_BNR_클라우드광고배너_1200x628.png",
+        "url": "./work-index/files/030/002.png",
+        "type": "PNG",
+        "size": 874030,
+        "image": true
+      },
+      {
+        "name": "231228_BNR_클라우드광고배너_900x1600.png",
+        "url": "./work-index/files/030/003.png",
+        "type": "PNG",
+        "size": 1627040,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "031",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "즉시개통서버띠배너",
@@ -338,9 +933,26 @@
     "preview": "031.jpg",
     "images": 2,
     "sources": 0,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "240215_BNR_즉시개통서버띠배너_v01.jpg",
+        "url": "./work-index/files/031/001.jpg",
+        "type": "JPG",
+        "size": 272720,
+        "image": true
+      },
+      {
+        "name": "240215_BNR_즉시개통서버띠배너_v02.png",
+        "url": "./work-index/files/031/002.png",
+        "type": "PNG",
+        "size": 278372,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "032",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "도메인리뉴얼안내배너",
@@ -349,9 +961,26 @@
     "preview": "032.jpg",
     "images": 2,
     "sources": 0,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "240603_BNR_도메인리뉴얼안내배너_600x1524.png",
+        "url": "./work-index/files/032/001.png",
+        "type": "PNG",
+        "size": 698700,
+        "image": true
+      },
+      {
+        "name": "240603_BNR_도메인리뉴얼안내배너_600x419.png",
+        "url": "./work-index/files/032/002.png",
+        "type": "PNG",
+        "size": 196990,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "033",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "추석연휴안내",
@@ -360,9 +989,26 @@
     "preview": "033.jpg",
     "images": 2,
     "sources": 0,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "240912_POPUP_추석연휴안내_HC.jpg",
+        "url": "./work-index/files/033/001.jpg",
+        "type": "JPG",
+        "size": 185833,
+        "image": true
+      },
+      {
+        "name": "240912_POPUP_추석연휴안내_NURI.jpg",
+        "url": "./work-index/files/033/002.jpg",
+        "type": "JPG",
+        "size": 178772,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "034",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "청구서메일배너",
@@ -371,9 +1017,33 @@
     "preview": "034.jpg",
     "images": 3,
     "sources": 0,
-    "files": 3
+    "files": 3,
+    "assets": [
+      {
+        "name": "241002_BNR_청구서메일배너_랜섬웨어_v01.png",
+        "url": "./work-index/files/034/001.png",
+        "type": "PNG",
+        "size": 34073,
+        "image": true
+      },
+      {
+        "name": "241002_BNR_청구서메일배너_랜섬웨어_v02.png",
+        "url": "./work-index/files/034/002.png",
+        "type": "PNG",
+        "size": 25955,
+        "image": true
+      },
+      {
+        "name": "241002_BNR_청구서메일배너_SSL.png",
+        "url": "./work-index/files/034/003.png",
+        "type": "PNG",
+        "size": 58365,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "035",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "도메인네이버웍스",
@@ -382,9 +1052,19 @@
     "preview": "035.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "241007_BNR_도메인네이버웍스.jpg",
+        "url": "./work-index/files/035/001.jpg",
+        "type": "JPG",
+        "size": 149703,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "036",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "설연휴공지",
@@ -393,9 +1073,47 @@
     "preview": "036.jpg",
     "images": 5,
     "sources": 0,
-    "files": 5
+    "files": 5,
+    "assets": [
+      {
+        "name": "250122_POPUP_설연휴공지_DOMAIN.png",
+        "url": "./work-index/files/036/001.png",
+        "type": "PNG",
+        "size": 335911,
+        "image": true
+      },
+      {
+        "name": "250122_POPUP_설연휴공지_DOMAINBNR.png",
+        "url": "./work-index/files/036/002.png",
+        "type": "PNG",
+        "size": 647337,
+        "image": true
+      },
+      {
+        "name": "250122_POPUP_설연휴공지_EHOST_CN.png",
+        "url": "./work-index/files/036/003.png",
+        "type": "PNG",
+        "size": 349647,
+        "image": true
+      },
+      {
+        "name": "250122_POPUP_설연휴공지_EHOST_EN.png",
+        "url": "./work-index/files/036/004.png",
+        "type": "PNG",
+        "size": 347031,
+        "image": true
+      },
+      {
+        "name": "250122_POPUP_설연휴공지_HC.png",
+        "url": "./work-index/files/036/005.png",
+        "type": "PNG",
+        "size": 327335,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "037",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "MOU체결디지털현수막",
@@ -404,9 +1122,19 @@
     "preview": "037.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "250814_BNR_MOU체결디지털현수막.png",
+        "url": "./work-index/files/037/001.png",
+        "type": "PNG",
+        "size": 128142,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "038",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "EHOST-vps",
@@ -415,9 +1143,26 @@
     "preview": "038.jpg",
     "images": 2,
     "sources": 0,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "250828_POPUP_EHOST-vps_CN.png",
+        "url": "./work-index/files/038/001.png",
+        "type": "PNG",
+        "size": 424829,
+        "image": true
+      },
+      {
+        "name": "250828_POPUP_EHOST-vps_EN.png",
+        "url": "./work-index/files/038/002.png",
+        "type": "PNG",
+        "size": 423303,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "039",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "클라우드x온프레미스",
@@ -426,9 +1171,19 @@
     "preview": "039.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "250912_HEROBNR_클라우드x온프레미스.png",
+        "url": "./work-index/files/039/001.png",
+        "type": "PNG",
+        "size": 721665,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "040",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "EHOST-proxmox",
@@ -437,9 +1192,26 @@
     "preview": "040.jpg",
     "images": 2,
     "sources": 0,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "250912_POPUP_EHOST-proxmox_CN.png",
+        "url": "./work-index/files/040/001.png",
+        "type": "PNG",
+        "size": 580579,
+        "image": true
+      },
+      {
+        "name": "250912_POPUP_EHOST-proxmox_EN.png",
+        "url": "./work-index/files/040/002.png",
+        "type": "PNG",
+        "size": 612719,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "041",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "EHOST신년팝업",
@@ -448,9 +1220,26 @@
     "preview": "041.jpg",
     "images": 2,
     "sources": 0,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "251229_POPUP_EHOST신년팝업_CN.png",
+        "url": "./work-index/files/041/001.png",
+        "type": "PNG",
+        "size": 476417,
+        "image": true
+      },
+      {
+        "name": "251229_POPUP_EHOST신년팝업_EN.png",
+        "url": "./work-index/files/041/002.png",
+        "type": "PNG",
+        "size": 475163,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "042",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "웹방화벽x백신패키지",
@@ -459,9 +1248,19 @@
     "preview": "042.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "260115_POPUP_웹방화벽x백신패키지.jpg",
+        "url": "./work-index/files/042/001.jpg",
+        "type": "JPG",
+        "size": 338383,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "043",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "AI EHOST발렌타인프로모션",
@@ -470,9 +1269,19 @@
     "preview": "043.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "260130_POPUP_AI_EHOST발렌타인프로모션.png",
+        "url": "./work-index/files/043/001.png",
+        "type": "PNG",
+        "size": 421267,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "044",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "AI EHOST설날프로모션",
@@ -481,9 +1290,26 @@
     "preview": "044.jpg",
     "images": 2,
     "sources": 0,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "260205_POPUP_AI_EHOST설날프로모션_CN.png",
+        "url": "./work-index/files/044/001.png",
+        "type": "PNG",
+        "size": 546366,
+        "image": true
+      },
+      {
+        "name": "260205_POPUP_AI_EHOST설날프로모션_EN.png",
+        "url": "./work-index/files/044/002.png",
+        "type": "PNG",
+        "size": 584764,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "045",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "이호스트광고배너",
@@ -492,9 +1318,33 @@
     "preview": "045.jpg",
     "images": 3,
     "sources": 0,
-    "files": 3
+    "files": 3,
+    "assets": [
+      {
+        "name": "260414_GIFBNR_이호스트광고배너_160x600.gif",
+        "url": "./work-index/files/045/001.gif",
+        "type": "GIF",
+        "size": 116359,
+        "image": true
+      },
+      {
+        "name": "260414_GIFBNR_이호스트광고배너_300x250.gif",
+        "url": "./work-index/files/045/002.gif",
+        "type": "GIF",
+        "size": 193090,
+        "image": true
+      },
+      {
+        "name": "260414_GIFBNR_이호스트광고배너.png",
+        "url": "./work-index/files/045/003.png",
+        "type": "PNG",
+        "size": 11526,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "046",
     "category": "BANNER_POPUP",
     "categoryLabel": "배너 · 팝업",
     "title": "autoSSL안내",
@@ -503,9 +1353,19 @@
     "preview": "046.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "260731_HEROBNR_autoSSL.png",
+        "url": "./work-index/files/046/001.png",
+        "type": "PNG",
+        "size": 638338,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "047",
     "category": "EDM",
     "categoryLabel": "이메일 · EDM",
     "title": "2단계숫자도메인",
@@ -514,9 +1374,40 @@
     "preview": "047.jpg",
     "images": 2,
     "sources": 2,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "200325_2단계_600x1028.jpg",
+        "url": "./work-index/files/047/001.jpg",
+        "type": "JPG",
+        "size": 392047,
+        "image": true
+      },
+      {
+        "name": "200325_2단계_600x1028.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1347187,
+        "image": false
+      },
+      {
+        "name": "200325_2단계_메인배너_573x132.jpg",
+        "url": "./work-index/files/047/003.jpg",
+        "type": "JPG",
+        "size": 71516,
+        "image": true
+      },
+      {
+        "name": "200325_2단계_메인배너_573x132.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 400418,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "048",
     "category": "EDM",
     "categoryLabel": "이메일 · EDM",
     "title": "발송메일",
@@ -525,9 +1416,201 @@
     "preview": "048.jpg",
     "images": 19,
     "sources": 2,
-    "files": 33
+    "files": 27,
+    "assets": [
+      {
+        "name": "DESIGN/200401_발송메일_누리호스팅ver.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 823878,
+        "image": false
+      },
+      {
+        "name": "DESIGN/200401_발송메일_호스트센터ver.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 824095,
+        "image": false
+      },
+      {
+        "name": "DESIGN/200401_EDM_발송메일_HC.jpg",
+        "url": "./work-index/files/048/003.jpg",
+        "type": "JPG",
+        "size": 260183,
+        "image": true
+      },
+      {
+        "name": "DESIGN/200401_EDM_발송메일_NURI.jpg",
+        "url": "./work-index/files/048/004.jpg",
+        "type": "JPG",
+        "size": 261578,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_hc.zip",
+        "url": null,
+        "type": "ZIP",
+        "size": 443593,
+        "image": false
+      },
+      {
+        "name": "EDM/mail_hc/img/cms_down_btn.gif",
+        "url": "./work-index/files/048/006.gif",
+        "type": "GIF",
+        "size": 4685,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_hc/img/hc_homepage.jpg",
+        "url": "./work-index/files/048/007.jpg",
+        "type": "JPG",
+        "size": 18689,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_hc/img/logo_footer.gif",
+        "url": "./work-index/files/048/008.gif",
+        "type": "GIF",
+        "size": 2867,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_hc/img/notice_hostcenter.jpg",
+        "url": "./work-index/files/048/009.jpg",
+        "type": "JPG",
+        "size": 260183,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_hc/img/notice_nurihosting.jpg",
+        "url": "./work-index/files/048/010.jpg",
+        "type": "JPG",
+        "size": 261578,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_hc/img/notice.gif",
+        "url": "./work-index/files/048/011.gif",
+        "type": "GIF",
+        "size": 54251,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_hc/img/nuri_homepage.jpg",
+        "url": "./work-index/files/048/012.jpg",
+        "type": "JPG",
+        "size": 18757,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_hc/index.html",
+        "url": null,
+        "type": "HTML",
+        "size": 3066,
+        "image": false
+      },
+      {
+        "name": "EDM/mail_nuri.zip",
+        "url": null,
+        "type": "ZIP",
+        "size": 448009,
+        "image": false
+      },
+      {
+        "name": "EDM/mail_nuri/img/cms_down_btn.gif",
+        "url": "./work-index/files/048/015.gif",
+        "type": "GIF",
+        "size": 4685,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_nuri/img/hc_homepage.jpg",
+        "url": "./work-index/files/048/016.jpg",
+        "type": "JPG",
+        "size": 18689,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_nuri/img/logo_footer.png",
+        "url": "./work-index/files/048/017.png",
+        "type": "PNG",
+        "size": 7664,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_nuri/img/notice_hostcenter.jpg",
+        "url": "./work-index/files/048/018.jpg",
+        "type": "JPG",
+        "size": 260183,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_nuri/img/notice_nurihosting.jpg",
+        "url": "./work-index/files/048/019.jpg",
+        "type": "JPG",
+        "size": 261578,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_nuri/img/notice.gif",
+        "url": "./work-index/files/048/020.gif",
+        "type": "GIF",
+        "size": 54251,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_nuri/img/nuri_homepage.jpg",
+        "url": "./work-index/files/048/021.jpg",
+        "type": "JPG",
+        "size": 18757,
+        "image": true
+      },
+      {
+        "name": "EDM/mail_nuri/index.html",
+        "url": null,
+        "type": "HTML",
+        "size": 3098,
+        "image": false
+      },
+      {
+        "name": "EDM/mail.zip",
+        "url": null,
+        "type": "ZIP",
+        "size": 63087,
+        "image": false
+      },
+      {
+        "name": "EDM/mail/img/cms_down_btn.gif",
+        "url": "./work-index/files/048/024.gif",
+        "type": "GIF",
+        "size": 4685,
+        "image": true
+      },
+      {
+        "name": "EDM/mail/img/logo_footer.gif",
+        "url": "./work-index/files/048/025.gif",
+        "type": "GIF",
+        "size": 2867,
+        "image": true
+      },
+      {
+        "name": "EDM/mail/img/notice.gif",
+        "url": "./work-index/files/048/026.gif",
+        "type": "GIF",
+        "size": 54251,
+        "image": true
+      },
+      {
+        "name": "EDM/mail/index.html",
+        "url": null,
+        "type": "HTML",
+        "size": 3657,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "049",
     "category": "EDM",
     "categoryLabel": "이메일 · EDM",
     "title": "메일링템플릿",
@@ -536,9 +1619,47 @@
     "preview": "049.jpg",
     "images": 4,
     "sources": 0,
-    "files": 5
+    "files": 5,
+    "assets": [
+      {
+        "name": "누리호스팅.png",
+        "url": "./work-index/files/049/001.png",
+        "type": "PNG",
+        "size": 193607,
+        "image": true
+      },
+      {
+        "name": "청구서idc-메일폼.jpg",
+        "url": "./work-index/files/049/002.jpg",
+        "type": "JPG",
+        "size": 331244,
+        "image": true
+      },
+      {
+        "name": "호스트센터-VER02.png",
+        "url": "./work-index/files/049/003.png",
+        "type": "PNG",
+        "size": 115479,
+        "image": true
+      },
+      {
+        "name": "호스트센터.png",
+        "url": "./work-index/files/049/004.png",
+        "type": "PNG",
+        "size": 196292,
+        "image": true
+      },
+      {
+        "name": "mail_change_hc.html",
+        "url": null,
+        "type": "HTML",
+        "size": 7353,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "050",
     "category": "EDM",
     "categoryLabel": "이메일 · EDM",
     "title": "도메인연장의달",
@@ -547,9 +1668,40 @@
     "preview": "050.jpg",
     "images": 2,
     "sources": 1,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "210107_EDM_도메인연장의달.jpg",
+        "url": "./work-index/files/050/001.jpg",
+        "type": "JPG",
+        "size": 283034,
+        "image": true
+      },
+      {
+        "name": "domain_mailling.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1132178,
+        "image": false
+      },
+      {
+        "name": "mailing/domain_mailling.html",
+        "url": null,
+        "type": "HTML",
+        "size": 1443,
+        "image": false
+      },
+      {
+        "name": "mailing/img/domain_mailling.jpg",
+        "url": "./work-index/files/050/004.jpg",
+        "type": "JPG",
+        "size": 283034,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "051",
     "category": "EDM",
     "categoryLabel": "이메일 · EDM",
     "title": "KORIDC",
@@ -558,9 +1710,26 @@
     "preview": "051.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "210413_EDM_KORIDC.jpg",
+        "url": "./work-index/files/051/001.jpg",
+        "type": "JPG",
+        "size": 787776,
+        "image": true
+      },
+      {
+        "name": "중국 메일링02.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 4216408,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "052",
     "category": "EDM",
     "categoryLabel": "이메일 · EDM",
     "title": "클라우드컨설팅홍보",
@@ -569,9 +1738,68 @@
     "preview": "052.jpg",
     "images": 5,
     "sources": 1,
-    "files": 8
+    "files": 8,
+    "assets": [
+      {
+        "name": "210630_EDM_클라우드컨설팅홍보_HC.jpg",
+        "url": "./work-index/files/052/001.jpg",
+        "type": "JPG",
+        "size": 274900,
+        "image": true
+      },
+      {
+        "name": "210630_EDM_클라우드컨설팅홍보_NURI.jpg",
+        "url": "./work-index/files/052/002.jpg",
+        "type": "JPG",
+        "size": 274470,
+        "image": true
+      },
+      {
+        "name": "210630_EDM_클라우드컨설팅홍보.jpg",
+        "url": "./work-index/files/052/003.jpg",
+        "type": "JPG",
+        "size": 246020,
+        "image": true
+      },
+      {
+        "name": "mailing/hc/img/Meet the Expert Campaign_hc.jpg",
+        "url": "./work-index/files/052/004.jpg",
+        "type": "JPG",
+        "size": 274900,
+        "image": true
+      },
+      {
+        "name": "mailing/hc/mailing.html",
+        "url": null,
+        "type": "HTML",
+        "size": 895,
+        "image": false
+      },
+      {
+        "name": "mailing/nuri/img/Meet the Expert Campaign_nuri.jpg",
+        "url": "./work-index/files/052/006.jpg",
+        "type": "JPG",
+        "size": 274470,
+        "image": true
+      },
+      {
+        "name": "mailing/nuri/mailing.html",
+        "url": null,
+        "type": "HTML",
+        "size": 900,
+        "image": false
+      },
+      {
+        "name": "Meet the Expert Campaign.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 909879,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "053",
     "category": "EDM",
     "categoryLabel": "이메일 · EDM",
     "title": "1월도메인연장의달",
@@ -580,9 +1808,40 @@
     "preview": "053.jpg",
     "images": 3,
     "sources": 0,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "231214_EDM_1월도메인연장의달.jpg",
+        "url": "./work-index/files/053/001.jpg",
+        "type": "JPG",
+        "size": 424383,
+        "image": true
+      },
+      {
+        "name": "mailing/domainEDM.html",
+        "url": null,
+        "type": "HTML",
+        "size": 1987,
+        "image": false
+      },
+      {
+        "name": "mailing/img/edm_bnr.jpg",
+        "url": "./work-index/files/053/003.jpg",
+        "type": "JPG",
+        "size": 384074,
+        "image": true
+      },
+      {
+        "name": "mailing/img/edm_footer.jpg",
+        "url": "./work-index/files/053/004.jpg",
+        "type": "JPG",
+        "size": 6206,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "054",
     "category": "EDM",
     "categoryLabel": "이메일 · EDM",
     "title": "카이퍼넷",
@@ -591,9 +1850,19 @@
     "preview": "054.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "카이퍼넷.png",
+        "url": "./work-index/files/054/001.png",
+        "type": "PNG",
+        "size": 241580,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "055",
     "category": "EDM",
     "categoryLabel": "이메일 · EDM",
     "title": "웹메일종료공지",
@@ -602,9 +1871,26 @@
     "preview": "055.jpg",
     "images": 1,
     "sources": 0,
-    "files": 3
+    "files": 2,
+    "assets": [
+      {
+        "name": "240603_EDM_웹메일종료공지.jpg",
+        "url": "./work-index/files/055/001.jpg",
+        "type": "JPG",
+        "size": 381314,
+        "image": true
+      },
+      {
+        "name": "mailing/mailing.html",
+        "url": null,
+        "type": "HTML",
+        "size": 1259,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "056",
     "category": "EDM",
     "categoryLabel": "이메일 · EDM",
     "title": "NHN이벤트홍보",
@@ -613,9 +1899,26 @@
     "preview": "056.jpg",
     "images": 1,
     "sources": 0,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "250522_EDM_NHN이벤트홍보.png",
+        "url": "./work-index/files/056/001.png",
+        "type": "PNG",
+        "size": 216474,
+        "image": true
+      },
+      {
+        "name": "mailing/mailing.html",
+        "url": null,
+        "type": "HTML",
+        "size": 1872,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "057",
     "category": "EDM",
     "categoryLabel": "이메일 · EDM",
     "title": "국제도메인비용인상안내",
@@ -624,9 +1927,26 @@
     "preview": "057.jpg",
     "images": 1,
     "sources": 0,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "260402_EDM_국제도메인비용인상안내.jpg",
+        "url": "./work-index/files/057/001.jpg",
+        "type": "JPG",
+        "size": 552332,
+        "image": true
+      },
+      {
+        "name": "mailing.html",
+        "url": null,
+        "type": "HTML",
+        "size": 801,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "058",
     "category": "EDM",
     "categoryLabel": "이메일 · EDM",
     "title": "autoSSL리뉴얼안내",
@@ -635,9 +1955,26 @@
     "preview": "058.jpg",
     "images": 1,
     "sources": 0,
-    "files": 3
+    "files": 2,
+    "assets": [
+      {
+        "name": "250618_EDM_autoSSL리뉴얼안내.png",
+        "url": "./work-index/files/058/001.png",
+        "type": "PNG",
+        "size": 592404,
+        "image": true
+      },
+      {
+        "name": "mailing/mailing.html",
+        "url": null,
+        "type": "HTML",
+        "size": 764,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "059",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "클라우드확산사업",
@@ -646,9 +1983,138 @@
     "preview": "059.jpg",
     "images": 10,
     "sources": 6,
-    "files": 20
+    "files": 18,
+    "assets": [
+      {
+        "name": "BNR/200605_EVENT_클라우드확산사업_BNR_HC.jpg",
+        "url": "./work-index/files/059/001.jpg",
+        "type": "JPG",
+        "size": 97753,
+        "image": true
+      },
+      {
+        "name": "BNR/200605_EVENT_클라우드확산사업_BNR_NURI.jpg",
+        "url": "./work-index/files/059/002.jpg",
+        "type": "JPG",
+        "size": 93259,
+        "image": true
+      },
+      {
+        "name": "BNR/메일링배너_누리ver.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 690276,
+        "image": false
+      },
+      {
+        "name": "BNR/event_20200608_main.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 769173,
+        "image": false
+      },
+      {
+        "name": "EDM/200605_EVENT_클라우드확산사업_EDM_HC.jpg",
+        "url": "./work-index/files/059/005.jpg",
+        "type": "JPG",
+        "size": 584174,
+        "image": true
+      },
+      {
+        "name": "EDM/200605_EVENT_클라우드확산사업_EDM_NURI.jpg",
+        "url": "./work-index/files/059/006.jpg",
+        "type": "JPG",
+        "size": 582105,
+        "image": true
+      },
+      {
+        "name": "EDM/메일링-누리ver_0605.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 2793726,
+        "image": false
+      },
+      {
+        "name": "EDM/메일링-호센ver_0605.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 2797635,
+        "image": false
+      },
+      {
+        "name": "EDM/mailing/클라우드확산사업_누리0608/img/메일링-누리ver_0605.jpg",
+        "url": "./work-index/files/059/009.jpg",
+        "type": "JPG",
+        "size": 582105,
+        "image": true
+      },
+      {
+        "name": "EDM/mailing/클라우드확산사업_누리0608/img/메일링-호센ver_0605.jpg",
+        "url": "./work-index/files/059/010.jpg",
+        "type": "JPG",
+        "size": 584174,
+        "image": true
+      },
+      {
+        "name": "EDM/mailing/클라우드확산사업_누리0608/Nurimail.html",
+        "url": null,
+        "type": "HTML",
+        "size": 1122,
+        "image": false
+      },
+      {
+        "name": "EDM/mailing/클라우드확산사업_호센0608/HCmail.html",
+        "url": null,
+        "type": "HTML",
+        "size": 1047,
+        "image": false
+      },
+      {
+        "name": "EDM/mailing/클라우드확산사업_호센0608/img/메일링-누리ver_0605.jpg",
+        "url": "./work-index/files/059/013.jpg",
+        "type": "JPG",
+        "size": 582105,
+        "image": true
+      },
+      {
+        "name": "EDM/mailing/클라우드확산사업_호센0608/img/메일링-호센ver_0605.jpg",
+        "url": "./work-index/files/059/014.jpg",
+        "type": "JPG",
+        "size": 584174,
+        "image": true
+      },
+      {
+        "name": "POPUP/200605_EVENT_클라우드확산사업_POPUP_HC.jpg",
+        "url": "./work-index/files/059/015.jpg",
+        "type": "JPG",
+        "size": 204717,
+        "image": true
+      },
+      {
+        "name": "POPUP/200605_EVENT_클라우드확산사업_POPUP_NURI.jpg",
+        "url": "./work-index/files/059/016.jpg",
+        "type": "JPG",
+        "size": 203663,
+        "image": true
+      },
+      {
+        "name": "POPUP/메일링-누리ver-팝업_0605.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1140999,
+        "image": false
+      },
+      {
+        "name": "POPUP/메일링-호센ver-팝업_0605.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1199880,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "060",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "TLD싹쓰리",
@@ -657,9 +2123,131 @@
     "preview": "060.jpg",
     "images": 9,
     "sources": 7,
-    "files": 17
+    "files": 17,
+    "assets": [
+      {
+        "name": "200831_EVENT_TLD싹쓰리_BNR_573x132.jpg",
+        "url": "./work-index/files/060/001.jpg",
+        "type": "JPG",
+        "size": 92754,
+        "image": true
+      },
+      {
+        "name": "200831_EVENT_TLD싹쓰리_BNR_695x57.jpg",
+        "url": "./work-index/files/060/002.jpg",
+        "type": "JPG",
+        "size": 57919,
+        "image": true
+      },
+      {
+        "name": "200831_EVENT_TLD싹쓰리_BNR.jpg",
+        "url": "./work-index/files/060/003.jpg",
+        "type": "JPG",
+        "size": 284585,
+        "image": true
+      },
+      {
+        "name": "200831_EVENT_TLD싹쓰리_EDM.jpg",
+        "url": "./work-index/files/060/004.jpg",
+        "type": "JPG",
+        "size": 774895,
+        "image": true
+      },
+      {
+        "name": "도메인_이벤트디자인_사이즈02_695x57.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1914035,
+        "image": false
+      },
+      {
+        "name": "도메인_이벤트디자인573x132.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1400321,
+        "image": false
+      },
+      {
+        "name": "도메인_이벤트디자인작업.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 11958079,
+        "image": false
+      },
+      {
+        "name": "ADDBNR/도메인_구글키워드광고02_300x300.jpg",
+        "url": "./work-index/files/060/008.jpg",
+        "type": "JPG",
+        "size": 34147,
+        "image": true
+      },
+      {
+        "name": "ADDBNR/도메인_구글키워드광고02_600x314.jpg",
+        "url": "./work-index/files/060/009.jpg",
+        "type": "JPG",
+        "size": 182502,
+        "image": true
+      },
+      {
+        "name": "ADDBNR/도메인_구글키워드광고1200x600.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 1963714,
+        "image": false
+      },
+      {
+        "name": "ADDBNR/도메인_구글키워드광고300x300.jpg",
+        "url": "./work-index/files/060/011.jpg",
+        "type": "JPG",
+        "size": 116868,
+        "image": true
+      },
+      {
+        "name": "ADDBNR/도메인_구글키워드광고300x300.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 61100001,
+        "image": false
+      },
+      {
+        "name": "ADDBNR/도메인_구글키워드광고600x314.jpg",
+        "url": "./work-index/files/060/013.jpg",
+        "type": "JPG",
+        "size": 186114,
+        "image": true
+      },
+      {
+        "name": "ADDBNR/도메인_구글키워드광고600x314.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 2161962,
+        "image": false
+      },
+      {
+        "name": "domain_event_mail.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 12001424,
+        "image": false
+      },
+      {
+        "name": "mailing/domain.html",
+        "url": null,
+        "type": "HTML",
+        "size": 967,
+        "image": false
+      },
+      {
+        "name": "mailing/img/domain_event_mail.jpg",
+        "url": "./work-index/files/060/017.jpg",
+        "type": "JPG",
+        "size": 774895,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "061",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "클라우드무료전략컨설팅",
@@ -668,9 +2256,54 @@
     "preview": "061.jpg",
     "images": 3,
     "sources": 3,
-    "files": 6
+    "files": 6,
+    "assets": [
+      {
+        "name": "201208_EVENT_클라우드무료전략컨설팅_BNR.jpg",
+        "url": "./work-index/files/061/001.jpg",
+        "type": "JPG",
+        "size": 42409,
+        "image": true
+      },
+      {
+        "name": "201208_EVENT_클라우드무료전략컨설팅_EDM.jpg",
+        "url": "./work-index/files/061/002.jpg",
+        "type": "JPG",
+        "size": 554492,
+        "image": true
+      },
+      {
+        "name": "201208_EVENT_클라우드무료전략컨설팅_POPUP.jpg",
+        "url": "./work-index/files/061/003.jpg",
+        "type": "JPG",
+        "size": 71726,
+        "image": true
+      },
+      {
+        "name": "클라우드무료전략컨설팅이벤트_썸네일.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 221471,
+        "image": false
+      },
+      {
+        "name": "클라우드무료전략컨설팅이벤트_팝업.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 308775,
+        "image": false
+      },
+      {
+        "name": "클라우드무료전략컨설팅이벤트.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 2341394,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "062",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "보안상품패키지",
@@ -679,9 +2312,138 @@
     "preview": "062.jpg",
     "images": 9,
     "sources": 7,
-    "files": 18
+    "files": 18,
+    "assets": [
+      {
+        "name": "210520_EVENT_보안상품패키지_BNR_340x110.jpg",
+        "url": "./work-index/files/062/001.jpg",
+        "type": "JPG",
+        "size": 33744,
+        "image": true
+      },
+      {
+        "name": "210520_EVENT_보안상품패키지_BNR_600x2173_v01.jpg",
+        "url": "./work-index/files/062/002.jpg",
+        "type": "JPG",
+        "size": 668514,
+        "image": true
+      },
+      {
+        "name": "210520_EVENT_보안상품패키지_BNR_HC_538x153_v01.jpg",
+        "url": "./work-index/files/062/003.jpg",
+        "type": "JPG",
+        "size": 75752,
+        "image": true
+      },
+      {
+        "name": "210520_EVENT_보안상품패키지_BNR_NURI_352x200_v01.jpg",
+        "url": "./work-index/files/062/004.jpg",
+        "type": "JPG",
+        "size": 69070,
+        "image": true
+      },
+      {
+        "name": "210520_EVENT_보안상품패키지_EDM_600x2239_v01.jpg",
+        "url": "./work-index/files/062/005.jpg",
+        "type": "JPG",
+        "size": 696403,
+        "image": true
+      },
+      {
+        "name": "210520_EVENT_보안상품패키지_POPUP_150x300_v01.jpg",
+        "url": "./work-index/files/062/006.jpg",
+        "type": "JPG",
+        "size": 48250,
+        "image": true
+      },
+      {
+        "name": "210520_EVENT_보안상품패키지_POPUP_600x432_v01.jpg",
+        "url": "./work-index/files/062/007.jpg",
+        "type": "JPG",
+        "size": 192536,
+        "image": true
+      },
+      {
+        "name": "EDM/mailing_hc/img/mailing.jpg",
+        "url": "./work-index/files/062/008.jpg",
+        "type": "JPG",
+        "size": 696403,
+        "image": true
+      },
+      {
+        "name": "EDM/mailing_hc/mailing_hc.html",
+        "url": null,
+        "type": "HTML",
+        "size": 899,
+        "image": false
+      },
+      {
+        "name": "EDM/mailing_nuri/img/mailing.jpg",
+        "url": "./work-index/files/062/010.jpg",
+        "type": "JPG",
+        "size": 696403,
+        "image": true
+      },
+      {
+        "name": "EDM/mailing_nuri/mailing_nuri.html",
+        "url": null,
+        "type": "HTML",
+        "size": 899,
+        "image": false
+      },
+      {
+        "name": "SOURCE/210520_EVENT_보안상품패키지_BNR_HC_SOURCE_v01.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 2448392,
+        "image": false
+      },
+      {
+        "name": "SOURCE/210520_EVENT_보안상품패키지_BNR_NURI_SOURCE_v01.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 2469504,
+        "image": false
+      },
+      {
+        "name": "SOURCE/210520_EVENT_보안상품패키지_EDM_SOURCE_v01.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 36877562,
+        "image": false
+      },
+      {
+        "name": "SOURCE/210520_EVENT_보안상품패키지_PAGE_SOURCE_v01.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 33669835,
+        "image": false
+      },
+      {
+        "name": "SOURCE/210520_EVENT_보안상품패키지_POPUP_SIDE_SOURCE_v01.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 416801,
+        "image": false
+      },
+      {
+        "name": "SOURCE/210520_EVENT_보안상품패키지_POPUP_SOURCE_v01.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 2463368,
+        "image": false
+      },
+      {
+        "name": "SOURCE/보안상품패키지기적의할인_340x110.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 322402,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "063",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "AWS커피",
@@ -690,9 +2452,40 @@
     "preview": "063.jpg",
     "images": 3,
     "sources": 0,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "210705_EVENT_AWS커피_EDM.jpg",
+        "url": "./work-index/files/063/001.jpg",
+        "type": "JPG",
+        "size": 284158,
+        "image": true
+      },
+      {
+        "name": "210705_EVENT_AWS커피_POPUP.jpg",
+        "url": "./work-index/files/063/002.jpg",
+        "type": "JPG",
+        "size": 166638,
+        "image": true
+      },
+      {
+        "name": "EDM/edm.html",
+        "url": null,
+        "type": "HTML",
+        "size": 847,
+        "image": false
+      },
+      {
+        "name": "EDM/img/AWS_EDM.jpg",
+        "url": "./work-index/files/063/004.jpg",
+        "type": "JPG",
+        "size": 284158,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "064",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "보안상품패키지 v2",
@@ -701,9 +2494,40 @@
     "preview": "064.jpg",
     "images": 2,
     "sources": 2,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "211101_EVENT_보안상품패키지_BNR_540x350_v2.jpg",
+        "url": "./work-index/files/064/001.jpg",
+        "type": "JPG",
+        "size": 148422,
+        "image": true
+      },
+      {
+        "name": "211101_EVENT_보안상품패키지_BNR_800x2153_v2.jpg",
+        "url": "./work-index/files/064/002.jpg",
+        "type": "JPG",
+        "size": 543584,
+        "image": true
+      },
+      {
+        "name": "보안상품패키지기적의할인_edm.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 42323227,
+        "image": false
+      },
+      {
+        "name": "보안상품패키지기적의할인540x350.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 3351727,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "065",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "안티랜섬웨어",
@@ -712,9 +2536,40 @@
     "preview": "065.jpg",
     "images": 3,
     "sources": 0,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "220704_EVENT_안티랜섬웨어업데이트_BNR_540x350.jpg",
+        "url": "./work-index/files/065/001.jpg",
+        "type": "JPG",
+        "size": 119953,
+        "image": true
+      },
+      {
+        "name": "220704_EVENT_안티랜섬웨어업데이트_EDM.jpg",
+        "url": "./work-index/files/065/002.jpg",
+        "type": "JPG",
+        "size": 283181,
+        "image": true
+      },
+      {
+        "name": "220704_EVENT_안티랜섬웨어업데이트_HEROBNR.jpg",
+        "url": "./work-index/files/065/003.jpg",
+        "type": "JPG",
+        "size": 808707,
+        "image": true
+      },
+      {
+        "name": "mailing.html",
+        "url": null,
+        "type": "HTML",
+        "size": 888,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "066",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "도메인가을",
@@ -723,9 +2578,103 @@
     "preview": "066.jpg",
     "images": 6,
     "sources": 6,
-    "files": 13
+    "files": 13,
+    "assets": [
+      {
+        "name": "BNR/230914_EVENT_도메인가을_BNR_219x156.jpg",
+        "url": "./work-index/files/066/001.jpg",
+        "type": "JPG",
+        "size": 28712,
+        "image": true
+      },
+      {
+        "name": "BNR/230914_EVENT_도메인가을_BNR_219x156.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 262256,
+        "image": false
+      },
+      {
+        "name": "BNR/230914_EVENT_도메인가을_BNR_223x119.jpg",
+        "url": "./work-index/files/066/003.jpg",
+        "type": "JPG",
+        "size": 24032,
+        "image": true
+      },
+      {
+        "name": "BNR/230914_EVENT_도메인가을_BNR_223x119.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 239887,
+        "image": false
+      },
+      {
+        "name": "BNR/230914_EVENT_도메인가을_BNR_546x132.jpg",
+        "url": "./work-index/files/066/005.jpg",
+        "type": "JPG",
+        "size": 43598,
+        "image": true
+      },
+      {
+        "name": "BNR/230914_EVENT_도메인가을_BNR_546x132.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 296782,
+        "image": false
+      },
+      {
+        "name": "BNR/230914_EVENT_도메인가을_BNR_573x132.jpg",
+        "url": "./work-index/files/066/007.jpg",
+        "type": "JPG",
+        "size": 43874,
+        "image": true
+      },
+      {
+        "name": "BNR/230914_EVENT_도메인가을_BNR_573x132.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 298456,
+        "image": false
+      },
+      {
+        "name": "BNR/230914_EVENT_도메인가을_BNR_600x1593.jpg",
+        "url": "./work-index/files/066/009.jpg",
+        "type": "JPG",
+        "size": 363224,
+        "image": true
+      },
+      {
+        "name": "BNR/230914_EVENT_도메인가을_BNR_600x1593.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 2607307,
+        "image": false
+      },
+      {
+        "name": "BNR/230914_EVENT_도메인가을_BNR_770x132.jpg",
+        "url": "./work-index/files/066/011.jpg",
+        "type": "JPG",
+        "size": 46481,
+        "image": true
+      },
+      {
+        "name": "BNR/230914_EVENT_도메인가을_BNR_770x132.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 320718,
+        "image": false
+      },
+      {
+        "name": "EDM/mailing/domainEvent.html",
+        "url": null,
+        "type": "HTML",
+        "size": 1818,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "067",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "누리xNHN세미나",
@@ -734,9 +2683,103 @@
     "preview": "067.jpg",
     "images": 9,
     "sources": 3,
-    "files": 13
+    "files": 13,
+    "assets": [
+      {
+        "name": "BNR/231220_EVENT_누리xNHN세미나_BNR_540x350.jpg",
+        "url": "./work-index/files/067/001.jpg",
+        "type": "JPG",
+        "size": 158837,
+        "image": true
+      },
+      {
+        "name": "BNR/231220_EVENT_누리xNHN세미나_BNR_600x993.png",
+        "url": "./work-index/files/067/002.png",
+        "type": "PNG",
+        "size": 315440,
+        "image": true
+      },
+      {
+        "name": "BNR/231220_EVENT_누리xNHN세미나_BNR_구글폼.png",
+        "url": "./work-index/files/067/003.png",
+        "type": "PNG",
+        "size": 325673,
+        "image": true
+      },
+      {
+        "name": "BNR/231220_EVENT_누리xNHN세미나_BNR_엘리베이터화면.jpg",
+        "url": "./work-index/files/067/004.jpg",
+        "type": "JPG",
+        "size": 1044085,
+        "image": true
+      },
+      {
+        "name": "BNR/231220_EVENT_누리xNHN세미나_HEROBNR.jpg",
+        "url": "./work-index/files/067/005.jpg",
+        "type": "JPG",
+        "size": 729557,
+        "image": true
+      },
+      {
+        "name": "BNR/231220_EVENT_누리xNHN세미나_SNSBNR.png",
+        "url": "./work-index/files/067/006.png",
+        "type": "PNG",
+        "size": 374951,
+        "image": true
+      },
+      {
+        "name": "BNR/240102_엘베포스터.ai",
+        "url": null,
+        "type": "AI",
+        "size": 4298056,
+        "image": false
+      },
+      {
+        "name": "EDM/231220_EVENT_누리xNHN세미나_EDM.png",
+        "url": "./work-index/files/067/008.png",
+        "type": "PNG",
+        "size": 309393,
+        "image": true
+      },
+      {
+        "name": "EDM/mailing.html",
+        "url": null,
+        "type": "HTML",
+        "size": 893,
+        "image": false
+      },
+      {
+        "name": "PRINT/231220_EVENT_누리xNHN세미나_PRINT_스티커.png",
+        "url": "./work-index/files/067/010.png",
+        "type": "PNG",
+        "size": 131091,
+        "image": true
+      },
+      {
+        "name": "PRINT/231220_EVENT_누리xNHN세미나_PRINT_A4.jpg",
+        "url": "./work-index/files/067/011.jpg",
+        "type": "JPG",
+        "size": 236145,
+        "image": true
+      },
+      {
+        "name": "PRINT/240102_A4.ai",
+        "url": null,
+        "type": "AI",
+        "size": 4413448,
+        "image": false
+      },
+      {
+        "name": "PRINT/답례품원형스티커.ai",
+        "url": null,
+        "type": "AI",
+        "size": 1747274,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "068",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "도메인할인",
@@ -745,9 +2788,61 @@
     "preview": "068.jpg",
     "images": 6,
     "sources": 0,
-    "files": 7
+    "files": 7,
+    "assets": [
+      {
+        "name": "BNR/240117_EVENT_도메인할인이벤트_BNR_219x156.jpg",
+        "url": "./work-index/files/068/001.jpg",
+        "type": "JPG",
+        "size": 39661,
+        "image": true
+      },
+      {
+        "name": "BNR/240117_EVENT_도메인할인이벤트_BNR_223x119.jpg",
+        "url": "./work-index/files/068/002.jpg",
+        "type": "JPG",
+        "size": 40561,
+        "image": true
+      },
+      {
+        "name": "BNR/240117_EVENT_도메인할인이벤트_BNR_555.jpg",
+        "url": "./work-index/files/068/003.jpg",
+        "type": "JPG",
+        "size": 86895,
+        "image": true
+      },
+      {
+        "name": "BNR/240117_EVENT_도메인할인이벤트_BNR_573x132.jpg",
+        "url": "./work-index/files/068/004.jpg",
+        "type": "JPG",
+        "size": 89451,
+        "image": true
+      },
+      {
+        "name": "BNR/240117_EVENT_도메인할인이벤트_BNR_600.jpg",
+        "url": "./work-index/files/068/005.jpg",
+        "type": "JPG",
+        "size": 350964,
+        "image": true
+      },
+      {
+        "name": "BNR/240117_EVENT_도메인할인이벤트_BNR_770.jpg",
+        "url": "./work-index/files/068/006.jpg",
+        "type": "JPG",
+        "size": 111773,
+        "image": true
+      },
+      {
+        "name": "EDM/mailing.html",
+        "url": null,
+        "type": "HTML",
+        "size": 2444,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "069",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "네이버웍스",
@@ -756,9 +2851,61 @@
     "preview": "069.jpg",
     "images": 6,
     "sources": 0,
-    "files": 7
+    "files": 7,
+    "assets": [
+      {
+        "name": "DESIGN/240408_EVENT_네이버웍스_BNR_113x186.png",
+        "url": "./work-index/files/069/001.png",
+        "type": "PNG",
+        "size": 20085,
+        "image": true
+      },
+      {
+        "name": "DESIGN/240408_EVENT_네이버웍스_BNR_1266x255.png",
+        "url": "./work-index/files/069/002.png",
+        "type": "PNG",
+        "size": 295854,
+        "image": true
+      },
+      {
+        "name": "DESIGN/240408_EVENT_네이버웍스_BNR_407x211.jpg",
+        "url": "./work-index/files/069/003.jpg",
+        "type": "JPG",
+        "size": 75667,
+        "image": true
+      },
+      {
+        "name": "DESIGN/240408_EVENT_네이버웍스_BNR_600x2540.jpg",
+        "url": "./work-index/files/069/004.jpg",
+        "type": "JPG",
+        "size": 800297,
+        "image": true
+      },
+      {
+        "name": "DESIGN/240408_EVENT_네이버웍스_EDM.jpg",
+        "url": "./work-index/files/069/005.jpg",
+        "type": "JPG",
+        "size": 863506,
+        "image": true
+      },
+      {
+        "name": "DESIGN/240408_EVENT_네이버웍스_HEROBNR.jpg",
+        "url": "./work-index/files/069/006.jpg",
+        "type": "JPG",
+        "size": 1291059,
+        "image": true
+      },
+      {
+        "name": "EDM/dmailing.html",
+        "url": null,
+        "type": "HTML",
+        "size": 1668,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "070",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "도메인신년",
@@ -767,9 +2914,40 @@
     "preview": "070.jpg",
     "images": 4,
     "sources": 0,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "BNR/241223_EVENT_도메인신년이벤트_BNR_382x211.jpg",
+        "url": "./work-index/files/070/001.jpg",
+        "type": "JPG",
+        "size": 108697,
+        "image": true
+      },
+      {
+        "name": "BNR/241223_EVENT_도메인신년이벤트_BNR_600x1386.jpg",
+        "url": "./work-index/files/070/002.jpg",
+        "type": "JPG",
+        "size": 610744,
+        "image": true
+      },
+      {
+        "name": "BNR/241223_EVENT_도메인신년이벤트_BNR_600x1504.jpg",
+        "url": "./work-index/files/070/003.jpg",
+        "type": "JPG",
+        "size": 749640,
+        "image": true
+      },
+      {
+        "name": "BNR/241223_EVENT_도메인신년이벤트_POPUP.jpg",
+        "url": "./work-index/files/070/004.jpg",
+        "type": "JPG",
+        "size": 224491,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "071",
     "category": "EVENT",
     "categoryLabel": "이벤트",
     "title": "도메인다년할인",
@@ -778,9 +2956,75 @@
     "preview": "071.jpg",
     "images": 8,
     "sources": 0,
-    "files": 9
+    "files": 9,
+    "assets": [
+      {
+        "name": "BNR/250821_EVENT_도메인다년할인_BNR_1266x192.png",
+        "url": "./work-index/files/071/001.png",
+        "type": "PNG",
+        "size": 149315,
+        "image": true
+      },
+      {
+        "name": "BNR/250821_EVENT_도메인다년할인_BNR_1280x150.png",
+        "url": "./work-index/files/071/002.png",
+        "type": "PNG",
+        "size": 124706,
+        "image": true
+      },
+      {
+        "name": "BNR/250821_EVENT_도메인다년할인_BNR_1920x150.png",
+        "url": "./work-index/files/071/003.png",
+        "type": "PNG",
+        "size": 164936,
+        "image": true
+      },
+      {
+        "name": "BNR/250821_EVENT_도메인다년할인_BNR_220x155.png",
+        "url": "./work-index/files/071/004.png",
+        "type": "PNG",
+        "size": 32254,
+        "image": true
+      },
+      {
+        "name": "BNR/250821_EVENT_도메인다년할인_BNR_382x211.png",
+        "url": "./work-index/files/071/005.png",
+        "type": "PNG",
+        "size": 64843,
+        "image": true
+      },
+      {
+        "name": "BNR/250821_EVENT_도메인다년할인_BNR_600x1847.png",
+        "url": "./work-index/files/071/006.png",
+        "type": "PNG",
+        "size": 496814,
+        "image": true
+      },
+      {
+        "name": "BNR/250821_EVENT_도메인다년할인_BNR_768x150.png",
+        "url": "./work-index/files/071/007.png",
+        "type": "PNG",
+        "size": 84318,
+        "image": true
+      },
+      {
+        "name": "EDM/250821_EVENT_도메인다년할인_EDM.png",
+        "url": "./work-index/files/071/008.png",
+        "type": "PNG",
+        "size": 493012,
+        "image": true
+      },
+      {
+        "name": "EDM/mailing.html",
+        "url": null,
+        "type": "HTML",
+        "size": 2093,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "072",
     "category": "LANDING",
     "categoryLabel": "랜딩 페이지",
     "title": "바우처",
@@ -789,9 +3033,40 @@
     "preview": "072.jpg",
     "images": 3,
     "sources": 0,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "DESIGN/220325_LANDING_바우처_BNR.jpg",
+        "url": "./work-index/files/072/001.jpg",
+        "type": "JPG",
+        "size": 81015,
+        "image": true
+      },
+      {
+        "name": "DESIGN/220325_LANDING_바우처_EDM.jpg",
+        "url": "./work-index/files/072/002.jpg",
+        "type": "JPG",
+        "size": 987852,
+        "image": true
+      },
+      {
+        "name": "DESIGN/220325_LANDING_바우처_PAGE_PC.jpg",
+        "url": "./work-index/files/072/003.jpg",
+        "type": "JPG",
+        "size": 1467278,
+        "image": true
+      },
+      {
+        "name": "DESIGN/피그마링크.txt",
+        "url": null,
+        "type": "TXT",
+        "size": 98,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "073",
     "category": "PAGE",
     "categoryLabel": "웹 페이지",
     "title": "KORIDC이벤트페이지",
@@ -800,9 +3075,19 @@
     "preview": "073.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "200723_PAGE_KORIDC이벤트페이지.jpg",
+        "url": "./work-index/files/073/001.jpg",
+        "type": "JPG",
+        "size": 920795,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "074",
     "category": "PAGE",
     "categoryLabel": "웹 페이지",
     "title": "NCP리뉴얼",
@@ -811,9 +3096,40 @@
     "preview": "074.jpg",
     "images": 2,
     "sources": 2,
-    "files": 4
+    "files": 4,
+    "assets": [
+      {
+        "name": "DESIGN/200810_PAGE_NCP리뉴얼_HC.jpg",
+        "url": "./work-index/files/074/001.jpg",
+        "type": "JPG",
+        "size": 753738,
+        "image": true
+      },
+      {
+        "name": "DESIGN/200810_PAGE_NCP리뉴얼_NURI.jpg",
+        "url": "./work-index/files/074/002.jpg",
+        "type": "JPG",
+        "size": 952216,
+        "image": true
+      },
+      {
+        "name": "DESIGN/NCP리뉴얼페이지_0812.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 5405977,
+        "image": false
+      },
+      {
+        "name": "DESIGN/ncp리뉴얼페이지_누리.psd",
+        "url": null,
+        "type": "PSD",
+        "size": 11018954,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "075",
     "category": "PAGE",
     "categoryLabel": "웹 페이지",
     "title": "CDN",
@@ -822,9 +3138,19 @@
     "preview": "075.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "221223_PAGE_CDN.png",
+        "url": "./work-index/files/075/001.png",
+        "type": "PNG",
+        "size": 1771546,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "076",
     "category": "PAGE",
     "categoryLabel": "웹 페이지",
     "title": "NHN클라우드",
@@ -833,9 +3159,19 @@
     "preview": "076.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "230428_PAGE_NHN클라우드.png",
+        "url": "./work-index/files/076/001.png",
+        "type": "PNG",
+        "size": 2056156,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "077",
     "category": "PAGE",
     "categoryLabel": "웹 페이지",
     "title": "파일서버(NAS)",
@@ -844,9 +3180,19 @@
     "preview": "077.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "231030_PAGE_파일서버(NAS).jpg",
+        "url": "./work-index/files/077/001.jpg",
+        "type": "JPG",
+        "size": 1705257,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "078",
     "category": "PAGE",
     "categoryLabel": "웹 페이지",
     "title": "보안,솔루션페이지5종",
@@ -855,9 +3201,61 @@
     "preview": "078.jpg",
     "images": 7,
     "sources": 0,
-    "files": 7
+    "files": 7,
+    "assets": [
+      {
+        "name": "240425_PAGE_노티피케이션.jpg",
+        "url": "./work-index/files/078/001.jpg",
+        "type": "JPG",
+        "size": 1717533,
+        "image": true
+      },
+      {
+        "name": "240425_PAGE_리셀러파트너.jpg",
+        "url": "./work-index/files/078/002.jpg",
+        "type": "JPG",
+        "size": 1729517,
+        "image": true
+      },
+      {
+        "name": "240425_PAGE_모바일앱보안.jpg",
+        "url": "./work-index/files/078/003.jpg",
+        "type": "JPG",
+        "size": 1656139,
+        "image": true
+      },
+      {
+        "name": "240425_PAGE_MS365-비즈니스.jpg",
+        "url": "./work-index/files/078/004.jpg",
+        "type": "JPG",
+        "size": 1542506,
+        "image": true
+      },
+      {
+        "name": "240425_PAGE_MS365-코파일럿.jpg",
+        "url": "./work-index/files/078/005.jpg",
+        "type": "JPG",
+        "size": 1626400,
+        "image": true
+      },
+      {
+        "name": "240425_PAGE_naverworks_MO.jpg",
+        "url": "./work-index/files/078/006.jpg",
+        "type": "JPG",
+        "size": 1271449,
+        "image": true
+      },
+      {
+        "name": "240425_PAGE_naverworks_PC.png",
+        "url": "./work-index/files/078/007.png",
+        "type": "PNG",
+        "size": 1309331,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "079",
     "category": "PAGE",
     "categoryLabel": "웹 페이지",
     "title": "클라우드플레어",
@@ -866,9 +3264,19 @@
     "preview": "079.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "241023_PAGE_클라우드플레어.JPG",
+        "url": "./work-index/files/079/001.jpg",
+        "type": "JPG",
+        "size": 493297,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "080",
     "category": "PAGE",
     "categoryLabel": "웹 페이지",
     "title": "SSL자동갱신인증서",
@@ -877,9 +3285,19 @@
     "preview": "080.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "260622_PAGE_SSL자동갱신인증서.png",
+        "url": "./work-index/files/080/001.png",
+        "type": "PNG",
+        "size": 1753209,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "081",
     "category": "PAGE",
     "categoryLabel": "웹 페이지",
     "title": "헤더메뉴리뉴얼",
@@ -888,9 +3306,19 @@
     "preview": "081.jpg",
     "images": 1,
     "sources": 0,
-    "files": 1
+    "files": 1,
+    "assets": [
+      {
+        "name": "260617_PAGE_헤더메뉴리뉴얼.png",
+        "url": "./work-index/files/081/001.png",
+        "type": "PNG",
+        "size": 51205,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "082",
     "category": "PLANNING",
     "categoryLabel": "기획",
     "title": "파트너프로그램 EDM",
@@ -899,9 +3327,33 @@
     "preview": "082.jpg",
     "images": 2,
     "sources": 0,
-    "files": 3
+    "files": 3,
+    "assets": [
+      {
+        "name": "BRIEF_BY_PLANNER/파트너프로그램.docx",
+        "url": null,
+        "type": "DOCX",
+        "size": 223289,
+        "image": false
+      },
+      {
+        "name": "DESIGN_BY_DESIGNER/파트너 프로그램_edm.png",
+        "url": "./work-index/files/082/002.png",
+        "type": "PNG",
+        "size": 269495,
+        "image": true
+      },
+      {
+        "name": "WIREFRAME_MY_WORK/파트너프로그램_와이어프레임.png",
+        "url": "./work-index/files/082/003.png",
+        "type": "PNG",
+        "size": 161147,
+        "image": true
+      }
+    ]
   },
   {
+    "id": "083",
     "category": "PRINT",
     "categoryLabel": "인쇄물",
     "title": "업무협약체결식현수막",
@@ -910,9 +3362,26 @@
     "preview": "083.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "220926_PRINT_업무협약체결식현수막.jpg",
+        "url": "./work-index/files/083/001.jpg",
+        "type": "JPG",
+        "size": 1705772,
+        "image": true
+      },
+      {
+        "name": "GettyImages-a10909301.ai",
+        "url": null,
+        "type": "AI",
+        "size": 241464,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "084",
     "category": "PRINT",
     "categoryLabel": "인쇄물",
     "title": "누리클라우드xNHNCloud",
@@ -921,9 +3390,26 @@
     "preview": null,
     "images": 0,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "현수막_outline.pdf",
+        "url": null,
+        "type": "PDF",
+        "size": 4032102,
+        "image": false
+      },
+      {
+        "name": "현수막.ai",
+        "url": null,
+        "type": "AI",
+        "size": 1831941,
+        "image": false
+      }
+    ]
   },
   {
+    "id": "085",
     "category": "PRINT",
     "categoryLabel": "인쇄물",
     "title": "업무협약식현수막",
@@ -932,6 +3418,22 @@
     "preview": "085.jpg",
     "images": 1,
     "sources": 1,
-    "files": 2
+    "files": 2,
+    "assets": [
+      {
+        "name": "250215_PRINT_업무협약식현수막.jpg",
+        "url": "./work-index/files/085/001.jpg",
+        "type": "JPG",
+        "size": 790553,
+        "image": true
+      },
+      {
+        "name": "햔스믹2500x500.ai",
+        "url": null,
+        "type": "AI",
+        "size": 1368642,
+        "image": false
+      }
+    ]
   }
 ]
