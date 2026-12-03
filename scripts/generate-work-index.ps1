@@ -44,7 +44,7 @@ foreach ($category in $categories.Keys) {
             try {
                 $original = [System.Drawing.Image]::FromFile($preview.FullName)
                 try {
-                    $scale = [Math]::Min(1, [Math]::Min(960 / $original.Width, 720 / $original.Height))
+                    $scale = [Math]::Min(1.0, [Math]::Min(960.0 / $original.Width, 720.0 / $original.Height))
                     $width = [Math]::Max(1, [int]($original.Width * $scale))
                     $height = [Math]::Max(1, [int]($original.Height * $scale))
                     $bitmap = [System.Drawing.Bitmap]::new($width, $height)
