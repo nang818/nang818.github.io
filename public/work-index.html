@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>전체 작업 목록 · Hostcenter</title>
+  <meta name="description" content="Hostcenter 작업물 전체 목록. 분야, 연도, 검색어로 작업을 찾아볼 수 있습니다.">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap');
+    :root{font-family:'Instrument Sans','DM Sans',sans-serif;color:#202b33;background:#f5f5f1}
+    *{box-sizing:border-box}body{margin:0}button,input{font:inherit}button{cursor:pointer}
+    .shell{max-width:1440px;margin:auto;padding:0 36px}.top{border-bottom:1px solid #dde1dc;background:#fff}
+    .top .shell{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:700;letter-spacing:-.04em;color:#193b44;text-decoration:none;font-size:20px}
+    .top a:last-child{color:#536269;text-decoration:none;font-size:13px}.top a:last-child:hover{text-decoration:underline}
+    .intro{padding:67px 0 38px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.15em;color:#218074;text-transform:uppercase}
+    h1{font-size:clamp(38px,5vw,68px);letter-spacing:-.065em;line-height:1.06;margin:14px 0 16px}
+    .intro p{color:#607076;line-height:1.65;margin:0;max-width:600px}
+    .summary{display:flex;gap:32px;margin-top:38px;padding:23px 0;border-top:1px solid #dce2dc;border-bottom:1px solid #dce2dc}
+    .stat strong{font-size:26px;letter-spacing:-.04em;margin-right:6px}.stat span{font-size:13px;color:#68777b}
+    .toolbar{display:flex;gap:12px;align-items:center;margin:26px 0 18px;flex-wrap:wrap}
+    .search{flex:1;min-width:250px;border:1px solid #cfd9d4;border-radius:9px;padding:13px 16px;background:#fff;outline:none}
+    .search:focus{border-color:#238f7f;box-shadow:0 0 0 3px #238f7f20}
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+    .chip{border:1px solid #d4ded8;background:#fff;border-radius:100px;padding:9px 14px;color:#536267;font-size:13px}
+    .chip.active{color:#fff;background:#194a48;border-color:#194a48}
+    .result{color:#69787c;font-size:13px;margin:0 0 17px}
+    .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-bottom:80px}
+    .card{border:1px solid #e0e5df;background:#fff;border-radius:12px;overflow:hidden;min-width:0;display:flex;flex-direction:column}
+    .thumb{height:205px;display:flex;align-items:center;justify-content:center;background:#e9eeeb;overflow:hidden;padding:12px}
+    .thumb img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 4px 10px #1a2b2718)}
+    .placeholder{color:#879791;font-size:13px}.body{padding:17px 18px 20px;flex:1;display:flex;flex-direction:column}
+    .meta{display:flex;gap:8px;align-items:center;font-size:11px;color:#6a7d7b;font-weight:600}
+    .dot{width:3px;height:3px;background:#a4b1ab;border-radius:50%}
+    h2{font-size:16px;line-height:1.45;letter-spacing:-.025em;margin:9px 0 6px;word-break:keep-all}
+    .folder{font-size:11px;line-height:1.5;color:#9ba9a6;word-break:break-all;margin-top:auto;padding-top:10px}
+    .counts{font-size:11px;color:#73837f;margin-top:10px}.empty{padding:60px 0;text-align:center;color:#6d7c79}
+    @media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:760px){.shell{padding:0 20px}.intro{padding-top:44px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.thumb{height:150px}.summary{gap:18px}.stat strong{font-size:21px}}
+    @media(max-width:500px){.grid{grid-template-columns:1fr}.thumb{height:230px}.summary{flex-wrap:wrap}.top .shell{height:60px}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="shell"><a class="brand" href="./work-index.html">Hostcenter / Work Index</a><a href="./index.html">기존 아카이브 보기 ↗</a></div></header>
+  <main class="shell">
+    <section class="intro"><div class="eyebrow">Complete work index</div><h1>전체 작업 목록</h1><p>작업 폴더에 모인 결과물을 분야와 연도별로 빠르게 살펴볼 수 있습니다. 각 항목은 폴더 하나를 기준으로 정리했습니다.</p>
+      <div class="summary"><div class="stat"><strong id="total">—</strong><span>작업</span></div><div class="stat"><strong id="category-count">—</strong><span>분야</span></div><div class="stat"><strong id="period">—</strong><span>작업 기간</span></div></div>
+    </section>
+    <div class="toolbar"><input class="search" id="search" type="search" placeholder="작업명, 폴더명 검색" aria-label="작업 검색"></div>
+    <div class="filters" id="categories" aria-label="분야 선택"></div>
+    <div class="filters" id="years" aria-label="연도 선택"></div>
+    <p class="result" id="result" aria-live="polite"></p><div class="grid" id="grid"></div>
+  </main>
+  <script>
+    const state = { category: 'all', year: 'all', query: '' };
+    const grid = document.querySelector('#grid');
+    const result = document.querySelector('#result');
+    const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
+    function drawFilters(node, values, selected, field) {
+      node.innerHTML = values.map(([value, label, count]) => `<button class="chip ${selected === value ? 'active' : ''}" type="button" data-value="${escapeHtml(value)}">${escapeHtml(label)}${count === undefined ? '' : ` ${count}`}</button>`).join('');
+      node.querySelectorAll('button').forEach(button => button.addEventListener('click', () => { state[field] = button.dataset.value; render(); }));
+    }
+    let items = [];
+    function render() {
+      const categories = [...new Set(items.map(item => item.category))];
+      const years = [...new Set(items.map(item => item.date?.slice(0,4)).filter(Boolean))].sort().reverse();
+      drawFilters(document.querySelector('#categories'), [['all','전체',items.length], ...categories.map(category => [category, items.find(item => item.category === category).categoryLabel, items.filter(item => item.category === category).length])], state.category, 'category');
+      drawFilters(document.querySelector('#years'), [['all','모든 연도'], ...years.map(year => [year,year])], state.year, 'year');
+      const query = state.query.trim().toLocaleLowerCase();
+      const visible = items.filter(item => (state.category === 'all' || item.category === state.category) && (state.year === 'all' || item.date?.startsWith(state.year)) && (!query || `${item.title} ${item.folder} ${item.categoryLabel}`.toLocaleLowerCase().includes(query)));
+      result.textContent = `${visible.length}개 작업 표시`;
+      grid.innerHTML = visible.length ? visible.map(item => `<article class="card"><div class="thumb">${item.preview ? `<img src="./work-index/images/${encodeURIComponent(item.preview)}" alt="${escapeHtml(item.title)} 미리보기" loading="lazy">` : '<span class="placeholder">미리보기 없음</span>'}</div><div class="body"><div class="meta"><span>${escapeHtml(item.categoryLabel)}</span><span class="dot"></span><span>${escapeHtml(item.date || '날짜 미상')}</span></div><h2>${escapeHtml(item.title)}</h2><div class="folder">${escapeHtml(item.folder)}</div><div class="counts">이미지 ${item.images} · 원본 ${item.sources} · 전체 파일 ${item.files}</div></div></article>`).join('') : '<p class="empty">검색 조건에 맞는 작업이 없습니다.</p>';
+    }
+    document.querySelector('#search').addEventListener('input', event => { state.query = event.target.value; render(); });
+    fetch('./work-index/items.json').then(response => { if (!response.ok) throw new Error('목록을 불러오지 못했습니다.'); return response.json(); }).then(data => {
+      items = data.sort((a,b) => (b.date || '').localeCompare(a.date || '') || a.folder.localeCompare(b.folder, 'ko'));
+      document.querySelector('#total').textContent = items.length;
+      document.querySelector('#category-count').textContent = new Set(items.map(item => item.category)).size;
+      const years = items.map(item => item.date?.slice(0,4)).filter(Boolean).sort();
+      document.querySelector('#period').textContent = `${years[0]}–${years[years.length-1]}`;
+      render();
+    }).catch(error => { result.textContent = error.message; });
+  </script>
+</body>
+</html>
